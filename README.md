@@ -20,6 +20,9 @@
 
 <div align="center">
 <!--START_SECTION:stats-->
+![Repos](https://img.shields.io/badge/Public%20Repos-7-0f172a?style=flat-square) ![Stars](https://img.shields.io/badge/Total%20Stars-0-eab308?style=flat-square) ![Top%20Lang](https://img.shields.io/badge/Top%20Lang-TypeScript-2563eb?style=flat-square)
+
+<sub>Last synced: 2026-12-22 16:03 UTC</sub>
 <!--END_SECTION:stats-->
 </div>
 
@@ -40,14 +43,24 @@
 </div>
 
 <!--START_SECTION:latest_repos-->
-_Syncing repositories..._
+| Repository | Language | Stars | Description |
+| :--- | :---: | :---: | :--- |
+| **[firefox-heic-viewer](https://github.com/Orville610/firefox-heic-viewer)** | `JavaScript` | ⭐ 0 | Firefox addon to view HEIC files using libheif-js.  |
+| **[buku-kas-kelas](https://github.com/Orville610/buku-kas-kelas)** | `TypeScript` | ⭐ 0 | No description |
+| **[padel](https://github.com/Orville610/padel)** | `HTML` | ⭐ 0 | No description |
+| **[portofolio](https://github.com/Orville610/portofolio)** | `TypeScript` | ⭐ 0 | No description |
+| **[website-osis](https://github.com/Orville610/website-osis)** | `TypeScript` | ⭐ 0 | No description |
 <!--END_SECTION:latest_repos-->
 
 ---
 
 ### Recent Activity
 <!--START_SECTION:activity-->
-_Syncing activity..._
+- Opened PR #1 in **[Orville610/Orville610](https://github.com/Orville610/Orville610)**
+- Opened PR #2 in **[Orville610/firefox-heic-viewer](https://github.com/Orville610/firefox-heic-viewer)**
+- Pushed 1 commit(s) to **[Orville610/firefox-heic-viewer](https://github.com/Orville610/firefox-heic-viewer)**
+- Opened PR #1 in **[Orville610/firefox-heic-viewer](https://github.com/Orville610/firefox-heic-viewer)**
+- Pushed 1 commit(s) to **[Orville610/buku-kas-kelas](https://github.com/Orville610/buku-kas-kelas)**
 <!--END_SECTION:activity-->
 
 ---
