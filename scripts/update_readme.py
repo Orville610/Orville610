@@ -114,16 +114,4 @@ def main():
     stats_md, repos_md = build_stats_and_repos()
     activity_md = build_activity()
 
-    with open(README_PATH, "r", encoding="utf-8") as f:
-        readme = f.read()
-
-    readme = replace_section(readme, "stats", stats_md)
-    readme = replace_section(readme, "latest_repos", repos_md)
-    readme = replace_section(readme, "activity", activity_md)
-
-    with open(README_PATH, "w", encoding="utf-8") as f:
-        f.write(readme)
-
-
-if __name__ == "__main__":
-    main()
+    with open(README_PATH, "r", encoding="utf-8") as f
