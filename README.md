@@ -2,11 +2,9 @@
   <img src="./src/Banner.gif" alt="Orville610 Banner" width="100%" />
 </div>
 
-<h1 align="center">Hi there, I'm Orville (Rville)</h1>
-<p align="center">
-  <b>Fullstack Developer (Backend-focused) · Informatics Student at Telkom University</b><br/>
-  Building APIs, self-hosted infrastructure, web overlays, and browser extensions.
-</p>
+<div align="center">
+  <img src="https://www.gitskins.com/api/section/hero?username=Orville610&theme=github-dark" alt="GitSkins Hero" />
+</div>
 
 <p align="center">
   <a href="https://rville.dev">
@@ -22,49 +20,34 @@
 
 <div align="center">
 <!--START_SECTION:stats-->
-![Repos](https://img.shields.io/badge/Public%20Repos-7-0f172a?style=flat-square) ![Stars](https://img.shields.io/badge/Total%20Stars-0-eab308?style=flat-square) ![Top%20Lang](https://img.shields.io/badge/Top%20Lang-TypeScript-2563eb?style=flat-square)
-
-<sub>Last synced: 2026-12-22 15:55 UTC</sub>
 <!--END_SECTION:stats-->
 </div>
 
 ---
 
-### Tech Stack
-<p align="left">
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" />
-</p>
+### GitSkins Live Stats & Stack
+<div align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=Orville610&theme=github-dark" alt="GitSkins Stats" />
+  <br/>
+  <img src="https://www.gitskins.com/api/section/stack?username=Orville610&theme=github-dark" alt="GitSkins Stack" />
+</div>
 
 ---
 
-### Latest Repositories
+### Featured & Latest Repositories
+<div align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=Orville610&theme=github-dark" alt="GitSkins Projects" />
+</div>
+
 <!--START_SECTION:latest_repos-->
-| Repository | Language | Stars | Description |
-| :--- | :---: | :---: | :--- |
-| **[firefox-heic-viewer](https://github.com/Orville610/firefox-heic-viewer)** | `JavaScript` | ⭐ 0 | Firefox addon to view HEIC files using libheif-js.  |
-| **[buku-kas-kelas](https://github.com/Orville610/buku-kas-kelas)** | `TypeScript` | ⭐ 0 | No description |
-| **[padel](https://github.com/Orville610/padel)** | `HTML` | ⭐ 0 | No description |
-| **[portofolio](https://github.com/Orville610/portofolio)** | `TypeScript` | ⭐ 0 | No description |
-| **[website-osis](https://github.com/Orville610/website-osis)** | `TypeScript` | ⭐ 0 | No description |
+_Syncing repositories..._
 <!--END_SECTION:latest_repos-->
 
 ---
 
 ### Recent Activity
 <!--START_SECTION:activity-->
-- Opened PR #2 in **[Orville610/firefox-heic-viewer](https://github.com/Orville610/firefox-heic-viewer)**
-- Pushed 1 commit(s) to **[Orville610/firefox-heic-viewer](https://github.com/Orville610/firefox-heic-viewer)**
-- Opened PR #1 in **[Orville610/firefox-heic-viewer](https://github.com/Orville610/firefox-heic-viewer)**
-- Pushed 1 commit(s) to **[Orville610/buku-kas-kelas](https://github.com/Orville610/buku-kas-kelas)**
+_Syncing activity..._
 <!--END_SECTION:activity-->
 
 ---
